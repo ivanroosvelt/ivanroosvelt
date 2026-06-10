@@ -2,7 +2,7 @@
 
 ## 🧠 Fullstack Developer & Software Engineer
 
-Apasionado por crear productos digitales que impactan positivamente en las personas. Trabajo en [Minkatec](https://www.minkatec.com.pe), empresa de desarrollo de software.
+Apasionado por crear productos digitales que impactan positivamente en las personas.
 
 ---
 
@@ -26,28 +26,31 @@ Apasionado por crear productos digitales que impactan positivamente en las perso
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
 ---
 
-## 🏢 Empresa
+## 🏢 Mi Empresa
 
-Trabajo en **[Minkatec](https://www.minkatec.com.pe)** — empresa peruana de desarrollo de software especializada en soluciones digitales a medida.
+### [![Minkatec](https://img.shields.io/badge/Minkatec-minkatec.com.pe-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.minkatec.com.pe)
 
----
+Soy fundador de **[Minkatec](https://www.minkatec.com.pe)**, empresa peruana de desarrollo de software que construye soluciones digitales a medida para negocios que quieren crecer.
 
-## 📬 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ivan_L%C3%B3pez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivanroosvelt/)
-[![MindSoul](https://img.shields.io/badge/MindSoul-App-FF6B6B?style=for-the-badge&logo=appstore&logoColor=white)](https://www.mindsoul.app)
-[![Minkatec](https://img.shields.io/badge/Minkatec-Website-333333?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.minkatec.com.pe)
-
----
-
-<img src="https://github-readme-stats.vercel.app/api?username=ivanroosvelt&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+> 💡 Desarrollamos apps móviles, plataformas web y sistemas backend con tecnología moderna.
+>
+> ---
+>
+> ## 📬 Contacto
+>
+> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ivan_L%C3%B3pez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivanroosvelt/)
+> [![MindSoul](https://img.shields.io/badge/MindSoul-App-FF6B6B?style=for-the-badge&logo=appstore&logoColor=white)](https://www.mindsoul.app)
+> [![Minkatec](https://img.shields.io/badge/Minkatec-Website-333333?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.minkatec.com.pe)

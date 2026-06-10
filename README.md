@@ -52,4 +52,4 @@ Trabajo en **[Minkatec](https://www.minkatec.com.pe)** — empresa peruana de de
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ivanroosvelt&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</div>div>
+</div>v>
